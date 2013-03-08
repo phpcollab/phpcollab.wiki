@@ -1,20 +1,22 @@
+## Outdated!!!
+
 **Abstract**: This guide explains how to download the last development version of phpCollab.
 
 **Intendend audience**: everybody interested to test the last version available only via CVS.
 
 **Requirements**: a **CVS client**.
-This guide explains how to configure and use [[http://www.tortoisecvs.org|TortoiseCVS]] (free). [[http://www.tortoisecvs.org/download.shtml|Download TortoiseCVS]] (suggested: version above 1.10). Install TortoiseCVS.
+This guide explains how to configure and use [TortoiseCVS](http://www.tortoisecvs.org) (free). [Download TortoiseCVS](http://www.tortoisecvs.org/download.shtml) (suggested: version above 1.10). Install TortoiseCVS.
 
 ##CVS Checkout
 
-Watch the [[http://www.pbworks.net/tutorial/tortoisecvs/|Video Tutorial - Checkout phpCollab with TortoiseCVS]] made by Paolo Brocco.
+Watch the [Video Tutorial - Checkout phpCollab with TortoiseCVS](http://www.pbworks.net/tutorial/tortoisecvs/) made by Paolo Brocco.
 
 Checkout means that you will download the entire module (a project is calles like that in CVS) from scratch.
 
 Click with the right mouse button on a folder, e.g. on C:\www, from the menu click on "CVS Checkout..." then insert these details:
 
 **CVSROOT**:
-:pserver:[[mailto:anonymous@phpcollab.cvs.sourceforge.net|anonymous@phpcollab.cvs.sourceforge.net]]:/cvsroot/phpcollab
+:pserver:anonymous@phpcollab.cvs.sourceforge.net:/cvsroot/phpcollab
 
 **Protocol** (should be already be set correctly):
 Password server (:pserver:)

@@ -1,5 +1,13 @@
 ## Outdated!!!
 
+
+***
+
+***
+
+***
+
+
 **Abstract**: This guide explains how to download the last development version of phpCollab.
 
 **Intendend audience**: everybody interested to test the last version available only via CVS.

@@ -5,7 +5,7 @@
 **Requirements**: a **CVS client**.
 This guide explains how to configure and use [[http://www.tortoisecvs.org|TortoiseCVS]] (free). [[http://www.tortoisecvs.org/download.shtml|Download TortoiseCVS]] (suggested: version above 1.10). Install TortoiseCVS.
 
-==CVS Checkout==
+##CVS Checkout
 
 Watch the [[http://www.pbworks.net/tutorial/tortoisecvs/|Video Tutorial - Checkout phpCollab with TortoiseCVS]] made by Paolo Brocco.
 
@@ -33,7 +33,7 @@ phpcollab-2.5
 
 Click on "OK": TortoiseCVS will begin to download "phpcollab-2.5" inside C:\www (or any other folder you've chosen).
 
-==CVS Update==
+##CVS Update
 
 As the name suggests, update will **only download the new or modified files**, synchronizing your local version with the last available version on the server. Do an update if you have already done a checkout previously (in the past hours or days). This will result in a faster download (compared to the checkout, which downloads everything from scratch).
 

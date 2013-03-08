@@ -13,8 +13,15 @@ We need to define the different communication channels and project management to
 * [phpCollab Tracker](http://sourceforge.net/tracker/?group_id=46510): bug reports, feature requests (**Conflict** with the Forum for the Support Requests. Solution: remove the Support Requests section from the tracker)
 * [phpCollab Forum](http://www.phpcollab.com/community/): discussions, support requests (**Conflict** with  the Tracker for bug/feature requests. Possible solution: clearly tell people to submit bugs in the tracker. Don't copy the bugs for them, ask them to do that)
 * **phpCollab**: we have the tool we are developing, we should use it to manage a release, at least "in the large": we can define a date e.g. for release 2.5 and all the phases to reach that date, it would be easier to reach the goal if we have the pressure of project management Gannt charts and visible calendar)
-* [phpCollab Google Group](http://groups.google.com/group/phpCollab): works like a forum/mailing list (**Conflict** with Forum and Blog)
-* [phpCollab-dev Google Group](http://groups.google.com/group/phpCollab-dev): discussions group intended for developers only (advantage: good alternative to e-mai;, disadvantage: not collaborative like the Wiki)
+
+### Online Resources
+**Google+ Communities**
+* public - [phpCollab Community](https://plus.google.com/communities/112512817832528763485) - Gather with other phpCollab enthusiasts and share your experiences!.
+* private - [phpCollab Developers Community](https://plus.google.com/communities/106833970274638528251)
+
+**Old Locations**
+* _depricated_ - [phpCollab Google Group](http://groups.google.com/group/phpCollab): works like a forum/mailing list (**Conflict** with Forum and Blog)
+* _depricated_ - [phpCollab-dev Google Group](http://groups.google.com/group/phpCollab-dev): discussions group intended for developers only (advantage: good alternative to e-mai;, disadvantage: not collaborative like the Wiki)
 * **E-mail**: goood for private messages (**Conflict** with other project management tools, with the tracker and with the forum if we use it to define next goals, tasks to do or discuss about bugs etc.
 * **Chat (Google Talk)**: nice way to know each other. Time consuming. If we chat we are not productive. Should be avoided ;)
 

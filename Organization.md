@@ -1,17 +1,17 @@
-##Goals
+## Goals
 
 * release a new stable 2.5 version
 * regain the public image and credibility
 * recruit new developers to release a 3.0 version
 
-##Communication platforms: overview
+## Communication platforms: overview
 
 We need to define the different communication channels and project management tools that we have and how/when to use them:
 
 * [phpCollab official Website/Blog](http://www.phpcollab.com): news about development, new releases, other nice news (e.g. new partnerships, half million download reached etc.)
 * [phpCollab Wiki](Home) : all the documentation (not only the install/upgrade guide, but also how to use the application) should be put there
-* [phpCollab Tracker](http://sourceforge.net/tracker/?group_id=46510): bug reports, feature requests (**Conflict** with the Forum for the Support Requests. Solution: remove the Support Requests section from the tracker)
-* [phpCollab Forum](http://www.phpcollab.com/community/): discussions, support requests (**Conflict** with  the Tracker for bug/feature requests. Possible solution: clearly tell people to submit bugs in the tracker. Don't copy the bugs for them, ask them to do that)
+* [phpCollab Issues](https://github.com/phpcollab/phpcollab/issues): bug reports, feature requests (**Conflict** with the Forum for the Support Requests. Solution: remove the Support Requests section from the tracker)
+
 * **phpCollab**: we have the tool we are developing, we should use it to manage a release, at least "in the large": we can define a date e.g. for release 2.5 and all the phases to reach that date, it would be easier to reach the goal if we have the pressure of project management Gannt charts and visible calendar)
 
 ### Online Resources

@@ -4,7 +4,7 @@
 1. Run `composer --no-dev --prefer-dist install` to pull down all the vendor packages needed, skipping the require-dev packages
 1. Delete the .git, .gitattributes, .github, .gitignore directories `rm -rf .git*`
 1. **DO NOT include the includes/settings.php file!!!!**  This file should not exist if you followed the instructions above.
-1. Create an archive of the phpcollab directory
+1. Create an archive of the phpcollab directory, phpcollab-vx.x.zip
 1. Go to [phpCollab Github Releases](https://github.com/phpcollab/phpcollab/releases)  page and click “Draft a new release”
 	1. Create a new tag using [Semantic Versioning 2.0.0 | Semantic Versioning](https://semver.org/) that mimics the new phpCollab version
 	2. Add a “Release Title” usually just the tag/version number

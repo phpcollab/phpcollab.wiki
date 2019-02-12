@@ -1,9 +1,9 @@
-##Why phpCollab should be rewritten
+## Why phpCollab should be rewritten
 * not modular: new features imply code hacks, patches etc. which can break things and is not a clean way to extend it
 * not "modern": lack of DB abstraction layer, debugging etc.
 * ...
 
-##Ideas for v3.0
+## Ideas for v3.0
 * PHP5
 * Framework ([Symfony Framework](http://www.symfony-project.com/) is too heavy for phpC)
 * Clean code / unit tests

@@ -1,3 +1,5 @@
+# _Draft_
+
 # Release Policy
 phpCollab follows the below release strategy in determining the kinds of changes different releases can
 accommodate and how lines of development are managed. phpCollab adopters can also expect the following 

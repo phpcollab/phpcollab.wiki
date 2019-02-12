@@ -25,11 +25,11 @@ We need to define the different communication channels and project management to
 * **E-mail**: goood for private messages (**Conflict** with other project management tools, with the tracker and with the forum if we use it to define next goals, tasks to do or discuss about bugs etc.
 * **Chat (Google Talk)**: nice way to know each other. Time consuming. If we chat we are not productive. Should be avoided ;)
 
-**Priorities**. We need:
+** Priorities**. We need:
 * website back and running (no dead links). Important for the image of the project.
 * phpCollab platform for us. Important for us, to have an overview of milestones, release dates, deadlines etc.
 
-##Roles
+## Roles
 
 the team is composed by project admins:
 * [mindblender](http://sourceforge.net/users/mindblender/): project admin, project architect, blog/forum admin, developer, community admin, forum moderator
@@ -43,7 +43,7 @@ past team members:
 * [sululdln](http://sourceforge.net/users/sululdln/): PHP developer
 * [pbworks](http://sourceforge.net/users/pbworks/)(firepol): wiki/documentation publisher, quality control, bug triage
 
-##Releases
+## Releases
 
 We need to publish a new release. It should be stable enough to be put in production environments.
 The [[Test cases]] page contains a checklists of functionalities to test before releasing rc4.

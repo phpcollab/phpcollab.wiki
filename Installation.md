@@ -14,9 +14,4 @@
 
 
 # Developer Install
-1. Clone repo
-1. cd into repo directory
-1. run `composer install`
-1. Follow steps above
-1. Setup web server to point to the repo directory
-1. Launch site in browser
+To build the project locally, please follow [this guide](https://phpcollab.github.io/phpcollab/developer/Build-Process.html).

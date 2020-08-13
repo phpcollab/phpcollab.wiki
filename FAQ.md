@@ -7,4 +7,17 @@ Use the values listed below based on what encryption method you are using:
     * MD5: e99a18c428cb38d5f260853678922e03
     * Plain: abc123
 
+* **Q: I can't upload large files**
+* **A:** PHP uses several settings for restricting the size of attachments.  Check the following items:
+
+    **settings.php**
+    `$maxFileSize`
+
+    **php.ini**
+    > * session.gc_maxlifetime
+    > * max_input_time
+    > * max_execution_time
+    > * upload_max_filesize
+    > * post_max_size
+
 ***

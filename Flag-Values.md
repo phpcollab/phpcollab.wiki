@@ -81,3 +81,10 @@
 0 => "Yes"
 1 => "No"
 ```
+
+### Invoicing Status
+```php
+0 => "Open"
+1 => "Sent"
+2 => "Paid"
+```

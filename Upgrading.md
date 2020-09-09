@@ -20,7 +20,7 @@ $version = "2.8.0";
 * Visit your site and confirm everything is working properly
 
 ### Recommended step:
-* Delete the `installation/` folder.  This can be done prior to uploading to your server.  This folder is *only* needed for new installs
+* Delete the `installation/` folder.  This can be done prior to uploading to your server.  This folder is **only** needed for new installs
 
 
 

@@ -49,12 +49,14 @@
 ```
 
 ### Status Topic Bis
+> Note the "reverse" boolean
 ```php
 0 => "Yes"
 1 => "No"
 ```
 
 ### Status Publish
+> Note the "reverse" boolean
 ```php
 0 => "Yes"
 1 => "No"
@@ -77,6 +79,7 @@
 ```
 
 ### Team Member Authorized
+> Note the "reverse" boolean
 ```php
 0 => "Yes"
 1 => "No"

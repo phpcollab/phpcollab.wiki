@@ -22,4 +22,7 @@ Use the values listed below based on what encryption method you are using:
     > * upload_max_filesize
     > * post_max_size
 
+    **per project setting**
+    > check to see if the project has set an upload limit
+
 ***
